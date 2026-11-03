@@ -1,0 +1,3 @@
+# Características dos Avatares
+
+## Minora
