@@ -114,3 +114,21 @@
 - cabelo meio ondulado preto
 - olhos castanhos esc.
 - pele branca
+
+##  Analysar
+- Pele morena
+- Cabelo cacheado
+- Olhos castanhos escuros
+- Usa aparelho
+
+## Allaphy
+- Cabelo raspado
+- Pele clara
+- Olho levemente puxado
+
+
+## Jenyffer
+- Cabelo liso longo
+- Pele parda
+- Olho levemente puxado
+
